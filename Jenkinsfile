@@ -20,7 +20,7 @@ pipeline {
         stage('Build and Test') {
             steps {
                 echo 'Building and testing application...'
-                sh 'mvn clean test'
+                bat 'mvn clean test'
             }
         }
 
